@@ -67,4 +67,6 @@ Screenshot capture uses `XZ_SHOT_DIR` and `XZ_SHOT_TAG`, at 360x640, 360x780 and
 - Save file: user://struck_proof_save.json
 - Supply: all territories except China mainland
 
-App Apple ID and submission state are recorded in RELEASE_STATUS.md once assigned.
+- App Apple ID: 6854370592
+- App Store link after approval: https://apps.apple.com/app/id6854370592
+- Release state: version 1.0 submitted, WAITING_FOR_REVIEW; exact IDs, build, recording and verification facts are recorded in RELEASE_STATUS.md.
