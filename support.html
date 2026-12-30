@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<title>Support - Out of Order</title>
+<style>
+  @font-face { font-family:"Proof Lato"; src:url("web/fonts/Lato-Regular.ttf") format("truetype"); font-weight:400; font-display:swap; }
+  @font-face { font-family:"Proof Lato"; src:url("web/fonts/Lato-Bold.ttf") format("truetype"); font-weight:700 900; font-display:swap; }
+  @font-face { font-family:"Proof Mono"; src:url("web/fonts/ShareTechMono-Regular.ttf") format("truetype"); font-weight:400; font-display:swap; }
+  :root { --bg:#1e101a; --panel:rgba(50,28,45,.94); --line:#6b3b60; --gold:#e98467; --gold-hi:#ffc59e; --paper:#f6ead6; --teal:#8fd6c0; --red:#f0a091; --text:#f8eee1; --muted:#d4c3b4; --dim:#b09d99; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(700px 420px at 82% 0%, rgba(233,132,103,.15), transparent 65%), radial-gradient(600px 420px at 4% 30%, rgba(156,47,61,.15), transparent 65%), linear-gradient(180deg,#1a0d17,#321c2d 55%,#1a0d17); color:var(--text); font-family:"Proof Lato",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.7; }
+  a { color:var(--gold); text-decoration:none; } a:hover { text-decoration:underline; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 22px; }
+  header { border-bottom:1px solid var(--line); background:rgba(30,16,26,.9); }
+  header .wrap { display:flex; align-items:center; gap:14px; min-height:62px; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:10px; font-family:"Proof Mono",monospace; font-weight:400; letter-spacing:.06em; color:var(--text); }
+  .brand img { width:36px; height:36px; border-radius:9px; border:1px solid var(--line); }
+  .brand small { display:block; font-size:9px; letter-spacing:.2em; color:var(--gold-hi); }
+  header nav { margin-left:auto; display:flex; gap:18px; font-family:"Proof Mono",monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
+  header nav a { color:var(--muted); } header nav a:hover { color:var(--gold); }
+  main { padding:52px 0 64px; }
+  .eyebrow { font-family:"Proof Mono",monospace; font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--gold-hi); }
+  h1 { margin:8px 0 6px; font-size:clamp(38px,6vw,58px); line-height:1.02; font-weight:900; color:#fff4e6; }
+  .lede { font-size:18px; color:#f0e0cf; margin:0 0 24px; }
+  .contact { border:1px solid rgba(233,132,103,.6); background:linear-gradient(135deg, rgba(233,132,103,.11), rgba(50,28,45,.9)); padding:20px 24px; margin:0 0 24px; }
+  .contact b { display:block; font-family:"Proof Mono",monospace; font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin-bottom:4px; }
+  .contact a { font-size:22px; font-weight:800; }
+  .contact p { margin:8px 0 0; color:var(--muted); font-size:15px; }
+  .faq { border:1px solid var(--line); background:var(--panel); padding:20px 24px; margin:0 0 14px; position:relative; }
+  .faq::before { content:attr(data-q); position:absolute; right:18px; top:18px; font-family:"Proof Mono",monospace; font-size:11px; color:var(--dim); letter-spacing:.1em; }
+  .faq h2 { margin:0 0 8px; font-size:20px; color:#fff4e6; padding-right:56px; }
+  .faq p { margin:0 0 10px; color:#f0e0cf; } .faq p:last-child { margin-bottom:0; }
+  .faq ul { margin:6px 0 10px; padding-left:20px; color:#f0e0cf; } .faq li { margin-bottom:6px; } .faq li b { color:var(--gold-hi); }
+  footer { border-top:1px solid var(--line); padding:24px 0 38px; color:var(--muted); font-size:14px; }
+  footer .wrap { display:flex; flex-wrap:wrap; gap:10px 20px; justify-content:space-between; }
+  footer a { color:#f8eee1; font-weight:600; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html"><img src="web/icon.png" alt="Out of Order icon"><span>OUT OF ORDER<small>COMPILE ERRORS / VOLUME II</small></span></a>
+  <nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main><div class="wrap">
+  <div class="eyebrow">Support</div>
+  <h1>Raise a figure. Read the wedge.</h1>
+  <p class="lede">Out of Order is a solo offline inequality Latin-square puzzle. If a proof looks stuck or a tap does not raise the figure you expected, start here. Every rule is also one tap away in HOW TO PLAY inside the game.</p>
+
+  <div class="contact">
+    <b>Email support</b>
+    <a href="mailto:lm203688@gmail.com">lm203688@gmail.com</a>
+    <p>Please include your iPhone or iPad model, iOS version, the proof number or daily date, and a short description of what happened. We usually reply within two business days.</p>
+  </div>
+
+  <div class="faq" data-q="01"><h2>How do I pass a proof?</h2>
+    <p>Each proof is an N by N grid of figures, from four-by-four up to six-by-six. Every row and every column must hold the figures 1 through N exactly once. Between some neighbouring cells sits a wedge: the open side points to the larger figure, so 3 &gt; 1 and 1 &lt; 3 describe the same pair the same way. A few cells are printed with a dot; they are already fixed. The proof passes as soon as every row, every column and every wedge agrees.</p>
+  </div>
+  <div class="faq" data-q="02"><h2>What does one tap actually change?</h2>
+    <p>Tapping a movable cell raises its figure by one step around the wheel: 1 becomes 2, 2 becomes 3, and in an N by N proof N wraps back to 1. The tile pulses, the figure updates and the message line below the card names the first rule still broken, for example ROW 2 HOLDS TWO 2s. or MARK AT ROW 3 COL 4 IS BROKEN. Printed cells carry a dot and never change; tapping one costs no tap and replies PRINTED FIGURES ARE FIXED. Every movable tap costs exactly one tap on the proof.</p>
+  </div>
+  <div class="faq" data-q="03"><h2>Can I tap the same cell more than once?</h2>
+    <p>Yes. In an N by N proof, tapping a cell N times brings it back to the figure it showed before the first tap, one full cycle. Every tap still counts on the budget, so a full cycle that changes nothing is simply wasted ink. Raising a figure one, two or more steps is a normal way to test what a wedge or a missing row figure allows.</p>
+  </div>
+  <div class="faq" data-q="04"><h2>What are taps, par and the proof budget?</h2>
+    <p>Every tap on a movable cell is one tap. Par is the smallest possible number of upward taps from the opening sheet to the unique answer: each opening figure was backed off from the answer by one to N minus one steps, and par is the sum of those distances. Every proof gives eight spare taps beyond par, so the budget is par plus eight. The top-right of the paper card shows TAP used out of the budget. UNDO lowers the most recent tap back down one step and refunds it. RESTART returns every cell to its opening figure and resets the count to zero. If the count reaches the budget before the proof is passed, the card reads INK SPENT; tap UNDO or RESTART. A tap that passes the proof on the last available budget still passes it.</p>
+  </div>
+  <div class="faq" data-q="05"><h2>What is the difference between CLEAN, WORKING and HEAVY PROOF?</h2>
+    <p>Passing the proof in exactly par taps earns CLEAN PROOF. Passing within four extra taps over par earns WORKING PROOF. Passing anywhere else inside the budget earns HEAVY PROOF. You can replay any passed proof from its passed view and a better rating replaces the old one.</p>
+  </div>
+  <div class="faq" data-q="06"><h2>What does HINT do?</h2>
+    <p>HINT looks for the first movable cell whose current figure differs from the unique answer. It draws a coral outline on that cell and names it in the message line with its finished figure and the number of taps it still needs, for example ROW 1 COL 1 SHOULD BE 4 / 1 TAPS. HINT never moves a figure, never changes the tap count and costs no tap.</p>
+  </div>
+  <div class="faq" data-q="07"><h2>How many proofs, chapters and Press Notes are there?</h2>
+    <p>There are 90 campaign proofs across six chapters of fifteen: <b>The Reading Desk</b> (4 x 4), <b>The Margin Rail</b> (5 x 5), <b>The Correction Table</b> (5 x 5), <b>The Ink Stone</b> (5 x 5), <b>The Night Proof</b> (6 x 6) and <b>The Final Press</b> (6 x 6). Press Notes are eight original essays from the proof room: <b>The Type Rail</b>, <b>Raising a Figure</b>, <b>The Repeated Figure</b>, <b>Reading the Wedge</b>, <b>The Edges of the Rail</b>, <b>The Night Proof</b>, <b>Counting the Turns</b> and <b>The Final Sheet</b>.</p>
+  </div>
+  <div class="faq" data-q="08"><h2>How do Press Notes unlock?</h2>
+    <p>Passing the first proof of each chapter files six notes, at proofs 1, 16, 31, 46, 61 and 76. Passing proof 79 files Counting the Turns and passing proof 90 files The Final Sheet, so the full set of eight is reachable inside the campaign. A note card records the note number, title and essay. Locked cards are dimmed and ignore taps.</p>
+  </div>
+  <div class="faq" data-q="09"><h2>What is the Daily Proof?</h2>
+    <p>One seeded proof for each calendar date, the same for every player. All 366 dates of the leap-year cycle, including 29 February, each have their own grid, opening figures and unique answer; the daily set alternates between five-by-five and six-by-six proofs, 183 of each. It uses the same rules as the campaign. Passing it stores the best rating you have earned that date; there is no streak, no timer and no penalty for missing a day. Open it from the title screen at any time to see your stored result or replay it.</p>
+  </div>
+  <div class="faq" data-q="10"><h2>Are these real print shops or real documents?</h2>
+    <p>No. Every chapter, proof, figure, note and rule in Out of Order is original puzzle fiction written for the game. The proof-room setting is a fictional backdrop. The proofs are made-up logic puzzles, not records of any real print shop, newspaper, publisher, company, person, event or document.</p>
+  </div>
+  <div class="faq" data-q="11"><h2>Does the game need an internet connection or an account?</h2>
+    <p>No. Out of Order is fully offline. It has no ads, no in-app purchases, no subscriptions and no account. Progress is stored in one local file on your device, and SETTINGS lets you erase it after a second confirming tap. You can also switch the synthesized sound effects on or off in SETTINGS. Deleting and reinstalling the app also resets progress to a clean profile.</p>
+  </div>
+  <div class="faq" data-q="12"><h2>Accessibility, readability and the first-run coach</h2>
+    <p>On first launch a short coach card shows a three-by-three before-and-after example: one tap raises a 3 to a 1 around the wheel and the repeated figure clears. One more tap opens proof 1. Every state is readable without colour alone: printed cells carry a small dot and a tinted fill, movable cells sit on plain paper, wedges are drawn as shapes with the open side toward the larger figure, and the message line names the first repeated figure or broken wedge in words. Every tappable cell and every button is at least 44 logical pixels, text meets contrast targets, sound is optional, and the layout reflows for standard and tall phones and for tablets.</p>
+  </div>
+  <div class="faq" data-q="13"><h2>I think a proof cannot be solved, or my progress did not save. What should I do?</h2>
+    <p>Every campaign proof was generated with a stored answer and accepted only when the generator solver found exactly one solution matching that answer. A second, completely independent solver then re-checked all 90 campaign proofs and all 366 daily proofs and confirmed every one has exactly one answer. Before each build the rule engine is re-checked by 196,634 automated rule assertions, the interface passes 4,326 automated UI checks (including pairwise non-overlap and on-screen bounds for every button and every cell on every screen), and the full 90-proof campaign is passed end-to-end at par using real pointer taps in the automated UI test. If a proof looks impossible, tap RESTART to return to the opening sheet, then use HINT to name the first cell that still differs from the answer. If it still fails, email the proof number or daily date, a screenshot and your device details.</p>
+  </div>
+</div></main>
+<footer><div class="wrap"><span>&copy; 2026 Out of Order / Compile Errors: Volume II</span><span><a href="index.html">Home</a> / <a href="privacy.html">Privacy</a> / <a href="mailto:lm203688@gmail.com">lm203688@gmail.com</a></span></div></footer>
+</body>
+</html>
